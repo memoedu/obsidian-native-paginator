@@ -43,4 +43,3 @@ test("page positions clamp and survive repagination", () => {
   const fraction = fractionFromPage(7, 11);
   assert.equal(pageFromFraction(fraction, 21), 14);
 });
-throw new Error("Intentional branch-rule validation failure");
